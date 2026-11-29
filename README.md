@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><b>14</b> real-pipeline web UIs &nbsp;·&nbsp; <b>1,800+</b> automated tests &nbsp;·&nbsp; <b>17</b> CI-gated pipelines &nbsp;·&nbsp; <b>0</b> front-end build steps</sub><br />
+  <sub><b>14</b> real-pipeline web UIs &nbsp;·&nbsp; <b>1,900+</b> automated tests &nbsp;·&nbsp; <b>17</b> CI-gated pipelines &nbsp;·&nbsp; <b>0</b> front-end build steps</sub><br />
   <sub>Every repo carries a review-ready quality PR with the full suite green — nothing merges to <code>main</code> without review.</sub>
 </p>
 
