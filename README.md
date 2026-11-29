@@ -43,7 +43,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/LocalGravity"><strong>LocalGravity</strong></a> · Native macOS AI Command Center<br />
-      <sub>Compiled Swift <code>WKWebView</code> shell paired with a zero-dependency Node.js agent runtime for local Ollama and cloud models. Ships with a live Apple Silicon SVG telemetry dashboard, isolated split-pane Artifact Canvas, 49 Mac &amp; web tools, 30 starter skills, voice/TTS, scheduled <code>launchd</code> jobs, and <strong>375+ passing tests</strong>.</sub>
+      <sub>Compiled Swift <code>WKWebView</code> shell paired with a zero-dependency Node.js agent runtime for local Ollama and cloud models. Ships with a live Apple Silicon SVG telemetry dashboard, isolated split-pane Artifact Canvas, 49 Mac &amp; web tools, 30 starter skills, voice/TTS, scheduled <code>launchd</code> jobs, and <strong>405+ passing tests</strong>.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/omni-code/tree/feature/ux-desktop-improvements"><strong>omni-code</strong></a> · Multi-LLM Desktop &amp; CLI Assistant<br />
@@ -93,7 +93,7 @@
 
 | Repository | Architecture & Scope | Verified Results & Test Runs |
 | :--- | :--- | :--- |
-| [**`LocalGravity`**](https://github.com/Thush099/LocalGravity) | Compiled Swift `WKWebView` + dependency-free Node.js (`>=22`) runtime for Ollama & cloud APIs, Artifact Canvas sandbox, Apple Silicon SVG telemetry & 49 Mac tools | `0` npm runtime dependencies; **`375+`** passing tests (`node --test`); GitHub Actions CI |
+| [**`LocalGravity`**](https://github.com/Thush099/LocalGravity) | Compiled Swift `WKWebView` + dependency-free Node.js (`>=22`) runtime for Ollama & cloud APIs, Artifact Canvas sandbox, Apple Silicon SVG telemetry & 49 Mac tools | `0` npm runtime dependencies; **`405+`** passing tests (`node --test`); GitHub Actions CI |
 | [**`veridoc-forensics`**](https://github.com/Thush099/veridoc-forensics) | OpenCV skew/blur restoration, JPEG Q90 ELA + smooth-noise MAD Z-score tamper detection, Tesseract OCR, hybrid BM25/TF-IDF claim verification, FastAPI UI | Mean char &amp; word OCR accuracy **`66.7%` → `100.0%`** (`0.0%` → `100.0%` on degraded scan), `100.0%` claim verdict &amp; tamper accuracy; **`52`** passing `pytest` tests |
 | [**`traceguard-eval`**](https://github.com/Thush099/traceguard-eval) | Deterministic tool-agent sandbox, adversarial prompt-injection &amp; HTTP/JSON fault fuzzer, schema/step-budget contracts, per-scenario outcome matrix, FastAPI Trace Replay UI | `TraceGuardHardenedAgent` **`100.00`** vs `63.33` (`SchemaRetryAgent`) &amp; `39.58` (`NaiveAgent`) benchmark (`100.00` vs `61.00` vs `37.69` on 30-run fuzz); **`49`** passing `pytest` tests |
 | [**`CM3604_CW`**](https://github.com/Thush099/CM3604_CW) | Automated fact-checking of LLM outputs against BM25 evidence passages with grouped CV ablations &amp; error analysis | Majority baseline `50.68%` (`112/221`) → Lexical overlap `84.16%` (`186/221`) → Fine-tuned DeBERTa NLI **`88.24%` (`195/221`)** |
@@ -102,6 +102,41 @@
 | [**`CM2604-Churn-Classifier`**](https://github.com/Thush099/CM2604-Churn-Classifier) | Telco customer churn benchmark comparing hyperparameter-tuned Decision Tree and Keras MLP | Strict train-only SMOTE oversampling to prevent leakage under ROC-AUC and generalization-gap evaluation |
 
 </details>
+
+---
+
+### Open-Source Community Tools
+
+Standalone tools built for the broader developer community, each filling a real gap in a popular project's ecosystem.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/flask-security-check"><strong>flask-security-check</strong></a> · Static security linter for Flask config<br />
+      <sub>Django has <code>check --deploy</code>; Flask has nothing. This zero-dependency CLI statically inspects your config (via <code>ast</code>, never importing your app) and flags missing/weak <code>SECRET_KEY</code>, <code>DEBUG=True</code>, insecure cookie flags, and CSRF-unsafe SameSite policies. 9 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/http-snapshot"><strong>http-snapshot</strong></a> · Snapshot + diff HTTP responses<br />
+      <sub>API regression testing for the <code>requests</code> ecosystem — capture HTTP responses once, then diff them on every run to catch unintended changes. Volatile headers ignored. 10 passing tests.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/ollama-model-audit"><strong>ollama-model-audit</strong></a> · CLI for Ollama model auditing<br />
+      <sub>List local Ollama models, audit total disk footprint and cleanup suggestions, benchmark tokens/sec — all from the terminal. Zero dependencies. 10 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/django-model-diagram"><strong>django-model-diagram</strong></a> · Mermaid ER diagrams from Django models<br />
+      <sub>Generates Mermaid ER diagrams directly from Django model code using stdlib <code>ast</code> (no Django import needed). Renders on GitHub, no Graphviz required. 6 passing tests.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Thush099/fastapi-production-starter"><strong>fastapi-production-starter</strong></a> · Production-ready FastAPI boilerplate<br />
+      <sub>JWT auth (bcrypt + PyJWT), SQLAlchemy 2.0 + Pydantic v2, structured logging, Docker, GitHub Actions CI, and a strong test suite — a clean, real-world starting point for FastAPI services. 8 passing tests.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
