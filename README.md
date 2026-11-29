@@ -132,6 +132,10 @@ Standalone tools built for the broader developer community, each filling a real 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/schema-diff"><strong>schema-diff</strong></a> · JSON Schema breaking-change detector<br />
+      <sub>Compares two JSON Schemas and classifies changes as breaking or non-breaking: type changes, removed fields, newly-required fields, enum removals, constraint narrowing. Built for API versioning and Pydantic/FastAPI model evolution. 16 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Thush099/jinja2-check"><strong>jinja2-check</strong></a> · Static linter for Jinja2 templates<br />
       <sub>Catches template errors at dev time using Jinja2's own parser: assignment typos in conditions, unclosed tags, deprecated syntax, XSS-risky <code>|safe</code> filters, and empty blocks. Works with Flask, Ansible, MkDocs, and any Jinja2 project. 15 passing tests.</sub>
     </td>
