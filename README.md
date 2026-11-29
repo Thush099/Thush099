@@ -132,6 +132,10 @@ Standalone tools built for the broader developer community, each filling a real 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/retry-sim"><strong>retry-sim</strong></a> · HTTP retry/backoff policy simulator<br />
+      <sub>Simulates retry policies under failure and reports success rate, avg/p95 wait times, and worst-case backoff. Tunes <code>max_retries</code>/<code>backoff_factor</code> with real numbers instead of guesswork. 13 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Thush099/schema-diff"><strong>schema-diff</strong></a> · JSON Schema breaking-change detector<br />
       <sub>Compares two JSON Schemas and classifies changes as breaking or non-breaking: type changes, removed fields, newly-required fields, enum removals, constraint narrowing. Built for API versioning and Pydantic/FastAPI model evolution. 16 passing tests.</sub>
     </td>
