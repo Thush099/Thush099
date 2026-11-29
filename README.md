@@ -43,7 +43,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/LocalGravity"><strong>LocalGravity</strong></a> · Native macOS AI Command Center<br />
-      <sub>Compiled Swift <code>WKWebView</code> shell paired with a zero-dependency Node.js agent runtime for local Ollama and cloud models. Ships with a live Apple Silicon SVG telemetry dashboard, isolated split-pane Artifact Canvas, 49 Mac &amp; web tools, 30 starter skills, voice/TTS, scheduled <code>launchd</code> jobs, and <strong>365 passing tests</strong>.</sub>
+      <sub>Compiled Swift <code>WKWebView</code> shell paired with a zero-dependency Node.js agent runtime for local Ollama and cloud models. Ships with a live Apple Silicon SVG telemetry dashboard, isolated split-pane Artifact Canvas, 49 Mac &amp; web tools, 30 starter skills, voice/TTS, scheduled <code>launchd</code> jobs, and <strong>375+ passing tests</strong>.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/omni-code/tree/feature/ux-desktop-improvements"><strong>omni-code</strong></a> · Multi-LLM Desktop &amp; CLI Assistant<br />
@@ -93,7 +93,7 @@
 
 | Repository | Architecture & Scope | Verified Results & Test Runs |
 | :--- | :--- | :--- |
-| [**`LocalGravity`**](https://github.com/Thush099/LocalGravity) | Compiled Swift `WKWebView` + dependency-free Node.js (`>=22`) runtime for Ollama & cloud APIs, Artifact Canvas sandbox, Apple Silicon SVG telemetry & 49 Mac tools | `0` npm runtime dependencies; **`365`** passing tests (`node --test`); GitHub Actions CI |
+| [**`LocalGravity`**](https://github.com/Thush099/LocalGravity) | Compiled Swift `WKWebView` + dependency-free Node.js (`>=22`) runtime for Ollama & cloud APIs, Artifact Canvas sandbox, Apple Silicon SVG telemetry & 49 Mac tools | `0` npm runtime dependencies; **`375+`** passing tests (`node --test`); GitHub Actions CI |
 | [**`veridoc-forensics`**](https://github.com/Thush099/veridoc-forensics) | OpenCV skew/blur restoration, JPEG Q90 ELA + smooth-noise MAD Z-score tamper detection, Tesseract OCR, hybrid BM25/TF-IDF claim verification, FastAPI UI | Mean char &amp; word OCR accuracy **`66.7%` → `100.0%`** (`0.0%` → `100.0%` on degraded scan), `100.0%` claim verdict &amp; tamper accuracy; **`52`** passing `pytest` tests |
 | [**`traceguard-eval`**](https://github.com/Thush099/traceguard-eval) | Deterministic tool-agent sandbox, adversarial prompt-injection &amp; HTTP/JSON fault fuzzer, schema/step-budget contracts, FastAPI Trace Replay UI | `TraceGuardHardenedAgent` **`100.00`** vs `63.33` (`SchemaRetryAgent`) &amp; `39.58` (`NaiveAgent`) benchmark (`100.00` vs `61.00` vs `37.69` on 30-run fuzz); **`45`** passing `pytest` tests |
 | [**`CM3604_CW`**](https://github.com/Thush099/CM3604_CW) | Automated fact-checking of LLM outputs against BM25 evidence passages with grouped CV ablations &amp; error analysis | Majority baseline `50.68%` (`112/221`) → Lexical overlap `84.16%` (`186/221`) → Fine-tuned DeBERTa NLI **`88.24%` (`195/221`)** |
@@ -157,7 +157,7 @@ Modular Python libraries spanning hybrid RAG, LLM faithfulness evaluation, strea
       <ul>
         <li>
           <a href="https://github.com/Thush099/data-profiler"><code>data-profiler</code></a><br />
-          <sub>Semantic column inference, IQR/z-score outlier &amp; leakage audits, declarative schema validation, remediation plans, and <code>--fail-on</code> CI gates.</sub>
+          <sub>Semantic column inference, IQR/z-score outlier &amp; leakage audits, declarative schema validation, remediation plans, and <code>--fail-on</code> CI gates with JSON-configurable thresholds.</sub>
         </li>
         <li>
           <a href="https://github.com/Thush099/fed-sim"><code>fed-sim</code></a><br />
@@ -191,7 +191,7 @@ These aren't one-off demos. Every repository — native macOS apps, Python ML li
 | :--- | :--- |
 | **Real-pipeline web UIs** | 14 local studios drive each repo's *actual* pipeline in the browser — no mock data, no canned responses. Single-file HTML behind a standard-library server, zero front-end build. |
 | **Boundary validation** | Every public CLI, API, and model boundary rejects invalid input with a clear `HTTP 400` or `ValueError` — never a silent wrong number. Regression-tested at each edge. |
-| **CI pipeline gating** | Opt-in `--fail-on` / `--min-*` threshold exit codes in 10 repos make CI fail the instant a quality metric regresses. |
+| **CI pipeline gating** | Opt-in `--fail-on` / `--min-*` threshold exit codes in 10 repos — plus `--baseline` regression gates that fail CI the instant accuracy drops or loss rises past a saved run — make CI fail the moment a quality metric regresses. |
 | **Numerical correctness** | Corner-case regression tests — NaN/inf rejection, score clamping, boundary ordering — guarantee metrics never mislead. |
 | **Accessible by default** | Skip links, semantic landmarks, `role="alert"` error regions, and `prefers-reduced-motion` guards in every UI. |
 | **Deterministic CI & tests** | 850+ automated `pytest` tests with GitHub Actions workflows across the release-ready Python projects. |
