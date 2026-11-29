@@ -113,7 +113,7 @@ Standalone tools built for the broader developer community, each filling a real 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/flask-security-check"><strong>flask-security-check</strong></a> · Static security linter for Flask config<br />
-      <sub>Django has <code>check --deploy</code>; Flask has nothing. This zero-dependency CLI statically inspects your config (via <code>ast</code>, never importing your app) and flags missing/weak <code>SECRET_KEY</code>, <code>DEBUG=True</code>, insecure cookie flags, and CSRF-unsafe SameSite policies. 9 passing tests.</sub>
+      <sub>Django has <code>check --deploy</code>; Flask has nothing. This zero-dependency CLI statically inspects your config (via <code>ast</code>, never importing your app) and flags missing/weak <code>SECRET_KEY</code>, <code>DEBUG=True</code>, insecure cookie flags, and CSRF-unsafe SameSite policies. 17 passing tests.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/http-snapshot"><strong>http-snapshot</strong></a> · Snapshot + diff HTTP responses<br />
