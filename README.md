@@ -131,7 +131,11 @@ Standalone tools built for the broader developer community, each filling a real 
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/jinja2-check"><strong>jinja2-check</strong></a> · Static linter for Jinja2 templates<br />
+      <sub>Catches template errors at dev time using Jinja2's own parser: assignment typos in conditions, unclosed tags, deprecated syntax, XSS-risky <code>|safe</code> filters, and empty blocks. Works with Flask, Ansible, MkDocs, and any Jinja2 project. 15 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Thush099/fastapi-production-starter"><strong>fastapi-production-starter</strong></a> · Production-ready FastAPI boilerplate<br />
       <sub>JWT auth (bcrypt + PyJWT), SQLAlchemy 2.0 + Pydantic v2, structured logging, Docker, GitHub Actions CI, and a strong test suite — a clean, real-world starting point for FastAPI services. 8 passing tests.</sub>
     </td>
