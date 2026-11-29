@@ -146,7 +146,7 @@ Modular Python libraries spanning hybrid RAG, LLM faithfulness evaluation, strea
         </li>
         <li>
           <a href="https://github.com/Thush099/drift-tracker"><code>drift-tracker</code></a><br />
-          <sub>Batch feature, prediction, and data-quality observability across <code>PSI</code>, two-sample <code>KS</code>, and <code>Jensen-Shannon</code> divergence with severity exit codes.</sub>
+          <sub>Batch feature, prediction, and data-quality observability across <code>PSI</code>, two-sample <code>KS</code>, and <code>Jensen-Shannon</code> divergence with severity exit codes and JSON-configurable alert thresholds.</sub>
         </li>
       </ul>
     </td>
