@@ -139,6 +139,8 @@ Standalone tools built for the broader developer community, each filling a real 
       <a href="https://github.com/Thush099/schema-diff"><strong>schema-diff</strong></a> · JSON Schema breaking-change detector<br />
       <sub>Compares two JSON Schemas and classifies changes as breaking or non-breaking: type changes, removed fields, newly-required fields, enum removals, constraint narrowing. Built for API versioning and Pydantic/FastAPI model evolution. 16 passing tests.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/jinja2-check"><strong>jinja2-check</strong></a> · Static linter for Jinja2 templates<br />
       <sub>Catches template errors at dev time using Jinja2's own parser: assignment typos in conditions, unclosed tags, deprecated syntax, XSS-risky <code>|safe</code> filters, and empty blocks. Works with Flask, Ansible, MkDocs, and any Jinja2 project. 15 passing tests.</sub>
@@ -146,6 +148,14 @@ Standalone tools built for the broader developer community, each filling a real 
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/fastapi-production-starter"><strong>fastapi-production-starter</strong></a> · Production-ready FastAPI boilerplate<br />
       <sub>JWT auth (bcrypt + PyJWT), SQLAlchemy 2.0 + Pydantic v2, structured logging, Docker, GitHub Actions CI, and a strong test suite — a clean, real-world starting point for FastAPI services. 8 passing tests.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Thush099/yt-dlp-manifest"><strong>yt-dlp-manifest</strong></a> · Download manifest tracker for yt-dlp<br />
+      <sub>Tracks yt-dlp downloads across runs — avoids re-downloading, detects cross-source duplicates, and generates clean <code>--download-archive</code> files with size/duration analytics. 14 passing tests.</sub>
+    </td>
+    <td width="50%" valign="top">
     </td>
   </tr>
 </table>
