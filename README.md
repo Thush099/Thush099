@@ -152,8 +152,8 @@ Standalone tools built for the broader developer community, each filling a real 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Thush099/hf-cache-pruner"><strong>hf-cache-pruner</strong></a> · HuggingFace cache scanner & pruner<br />
-      <sub>Scans <code>~/.cache/huggingface/hub</code> and safely deletes unused models not accessed in N days. Dry-run mode, size-sorted listing, and model search. Reclaims GBs of disk space for ML practitioners. 9 passing tests.</sub>
+      <a href="https://github.com/Thush099/hf-cache-pruner"><strong>hf-cache-pruner</strong></a> · Hugging Face cache scanner &amp; pruner<br />
+      <sub>Scans model caches, prunes by access age, and reports/reclaims unreferenced shared Xet blobs. Includes dry-run mode, size-sorted listing, and model search. 54 passing tests.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/yt-dlp-manifest"><strong>yt-dlp-manifest</strong></a> · Download manifest tracker for yt-dlp<br />
