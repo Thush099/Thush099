@@ -117,7 +117,7 @@ Standalone tools built for the broader developer community, each filling a real 
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/http-snapshot"><strong>http-snapshot</strong></a> · Snapshot + diff HTTP responses<br />
-      <sub>API regression testing for the <code>requests</code> ecosystem — capture HTTP responses once, then diff them on every run to catch unintended changes. Volatile headers ignored. 10 passing tests.</sub>
+      <sub>API regression testing for the <code>requests</code> ecosystem — capture HTTP responses once, then diff them on every run to catch unintended changes. Volatile headers ignored. 45 passing tests.</sub>
     </td>
   </tr>
   <tr>
