@@ -123,7 +123,7 @@ Standalone tools built for the broader developer community, each filling a real 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/ollama-model-audit"><strong>ollama-model-audit</strong></a> · CLI for Ollama model auditing<br />
-      <sub>List local Ollama models, audit total disk footprint and cleanup suggestions, benchmark tokens/sec — all from the terminal. Zero dependencies. 10 passing tests.</sub>
+      <sub>List local Ollama models, audit total disk footprint and cleanup suggestions, benchmark tokens/sec — all from the terminal. Zero dependencies. 97 passing tests.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Thush099/django-model-diagram"><strong>django-model-diagram</strong></a> · Mermaid ER diagrams from Django models<br />
